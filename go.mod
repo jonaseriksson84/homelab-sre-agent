@@ -5,7 +5,7 @@ go 1.26.1
 toolchain go1.26.4
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	modernc.org/sqlite v1.59.0
 )
 
